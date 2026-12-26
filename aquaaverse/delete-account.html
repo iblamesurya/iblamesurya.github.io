@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%230e6b56'/><text x='16' y='22' text-anchor='middle' fill='white' font-size='18' font-family='sans-serif' font-weight='bold'>A</text></svg>" />
+  <title>Delete Account &amp; Data — Aquaaverse</title>
+  <style>
+    :root {
+      --bg: #f7f8f6;
+      --surface: #ffffff;
+      --ink: #111b18;
+      --muted: #4b5d56;
+      --primary: #0e6b56;
+      --danger: #b91c1c;
+      --border: #dfe6e2;
+      --soft: #ebf5f1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Telugu", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 26px; line-height: 1.25; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--primary); }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table {
+      width: 100%;
+      min-width: 480px;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 13.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: var(--soft); color: var(--ink); font-weight: 700; }
+    label { display: block; font-size: 13.5px; font-weight: 600; margin: 12px 0 5px; }
+    input, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 12px 18px;
+      background: var(--danger);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-secondary {
+      background: var(--primary);
+      margin-left: 8px;
+    }
+    .notice {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #7f1d1d;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      margin-top: 10px;
+    }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--primary); margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Google Play User Data Policy &amp; India DPDP Act 2023</span>
+      <h1>Delete Your Aquaaverse Account &amp; Data</h1>
+      <p>
+        <strong>App Name:</strong> Aquaaverse (Android Package: <code>aquaa_verse.myapp</code>)<br />
+        <strong>Developer / Data Fiduciary:</strong> Surya Teja Tummala (Individual Solo Developer)<br />
+        <strong>Privacy &amp; Grievance Email:</strong> <a href="mailto:suryatummala2120@gmail.com">suryatummala2120@gmail.com</a>
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Option 1: Instant Permanent Deletion Inside the App (Recommended)</h2>
+      <ol>
+        <li>Open <strong>Aquaaverse</strong> on your Android phone and sign in to your account.</li>
+        <li>Tap the <strong>More &amp; Settings</strong> tab at the bottom right.</li>
+        <li>Tap <strong>Farm Profile &amp; Privacy Settings</strong> (or <strong>Privacy &amp; My Data &rarr; Delete Account</strong>).</li>
+        <li>Scroll to the bottom and tap <strong>Delete Account &amp; Farm Data</strong>.</li>
+        <li>Review the erasure summary, type <code>DELETE</code> to confirm, and tap <strong>Delete Permanently</strong>.</li>
+      </ol>
+      <div class="notice">
+        Account deletion is <strong>permanent and irreversible</strong> (not temporary deactivation). Once confirmed, your authentication account and farm data are immediately purged from active servers and your device's offline storage.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Option 2: Request Deletion on the Web (Without Reinstalling the App)</h2>
+      <p>
+        If you have already uninstalled Aquaaverse or cannot access the app, submit the request form below. It prepares a verified deletion email to the Data Fiduciary (<code>suryatummala2120@gmail.com</code>). We verify account ownership and complete permanent erasure within <strong>30 days</strong>.
+      </p>
+      <form id="webDeletionForm">
+        <label for="phone">Registered 10-Digit Indian Mobile Number (+91)</label>
+        <input id="phone" name="phone" type="tel" maxlength="14" placeholder="e.g. 9876543210" required />
+
+        <label for="reason">Optional Note / Reason</label>
+        <textarea id="reason" name="reason" rows="3" placeholder="Optional feedback or confirmation note"></textarea>
+
+        <button type="submit" class="btn">Submit Web Deletion Request via Email</button>
+      </form>
+      <p id="formStatus" style="margin-top:10px; font-weight:600; color:var(--primary);"></p>
+    </section>
+
+    <section class="card">
+      <h2>What Data Is Permanently Deleted vs. Legally Retained</h2>
+      <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Action on Deletion</th>
+            <th>Retention Duration</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Account Profile &amp; Auth (Name, Mobile Number, Profession, 18+ Flag, Push Tokens, Consents)</td>
+            <td><strong>Permanently Erased</strong></td>
+            <td>Immediate in-app / within 30 days for web requests</td>
+          </tr>
+          <tr>
+            <td>Farm &amp; Pond Telemetry (Farms, Ponds, Water Logs, Feed Logs, ABW Samples, Farm Expense/Harvest Ledgers)</td>
+            <td><strong>Permanently Erased</strong></td>
+            <td>Immediate in-app / within 30 days for web requests</td>
+          </tr>
+          <tr>
+            <td>AI History &amp; Uploaded Media (PrawnDoc Disease Scans &amp; Private Storage Photos)</td>
+            <td><strong>Permanently Erased</strong></td>
+            <td>Immediate in-app / within 30 days for web requests</td>
+          </tr>
+          <tr>
+            <td>Community Forum Posts</td>
+            <td><strong>Anonymized</strong> (Author name replaced with <code>Deleted Farmer</code>; user ID &amp; district removed; replies/likes deleted)</td>
+            <td>PII stripped immediately</td>
+          </tr>
+          <tr>
+            <td>Paid Subscription / Payment Invoice References (Razorpay / Google Play — Paid Users Only)</td>
+            <td><strong>Decoupled &amp; Retained for Tax Law</strong> (Order/payment ID, amount, date only; detached from active profile PII)</td>
+            <td>Up to 8 years (Indian Income Tax / GST statutory requirement)</td>
+          </tr>
+          <tr>
+            <td>Anonymized Security &amp; Erasure Audit Logs</td>
+            <td><strong>Retained Anonymized</strong> (Hashed actor ID, event type, timestamp only)</td>
+            <td>365 days (1 year minimum per DPDP Rules 6(1)(e) &amp; 8(3))</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section class="card" lang="te">
+      <h2>తెలుగు సారాంశం (ఖాతా &amp; డేటా శాశ్వత తొలగింపు)</h2>
+      <p>
+        <strong>యాప్ లోపల తొలగింపు:</strong> Aquaaverse యాప్ &rarr; <em>మరిన్ని &amp; సెట్టింగ్‌లు</em> &rarr; <em>రైతు &amp; ఫార్మ్ ప్రొఫైల్ సెట్టింగ్‌లు</em> &rarr; <em>ఖాతా &amp; డేటాను తొలగించండి</em> &rarr; <code>DELETE</code> అని టైప్ చేసి నిర్ధారించండి.
+      </p>
+      <p>
+        <strong>వెబ్ ద్వారా తొలగింపు:</strong> యాప్ అన్‌ఇన్‌స్టాల్ చేసినట్లయితే పై ఫారమ్ ద్వారా లేదా <strong>suryatummala2120@gmail.com</strong> కు మీ నమోదు చేసిన 10-అంకెల మొబైల్ నంబర్‌తో ఇమెయిల్ పంపండి. 30 రోజులలోపు మీ ప్రొఫైల్, చెరువులు, ఫోటోలు మరియు ఫార్మ్ రికార్డులు శాశ్వతంగా తొలగించబడతాయి. (చట్టపరమైన భద్రతా ఆడిట్ లాగ్‌లు 1 సంవత్సరం మరియు చెల్లింపు రసీదు రిఫరెన్సులు పన్ను చట్టం ప్రకారం పేరు/ఫోన్ లేకుండా నిల్వ చేయబడతాయి.)
+      </p>
+    </section>
+
+    <footer>
+      <a href="./privacy-policy.html">Privacy Policy</a> &middot;
+      <a href="./terms-of-service.html">Terms of Service</a> &middot;
+      <span>Jurisdiction: Vijayawada, Andhra Pradesh, India</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("webDeletionForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var raw = document.getElementById("phone").value.replace(/\D/g, "");
+      if (raw.length === 12 && raw.startsWith("91")) raw = raw.slice(2);
+      if (!/^[6-9]\d{9}$/.test(raw)) {
+        document.getElementById("formStatus").textContent =
+          "Please enter a valid 10-digit Indian mobile number.";
+        return;
+      }
+      var reason = document.getElementById("reason").value.trim();
+      var subject = encodeURIComponent("Aquaaverse Permanent Account Deletion Request — +91 " + raw);
+      var body = encodeURIComponent(
+        "Hello Surya Teja Tummala (Grievance Officer — Aquaaverse),\n\n" +
+        "I request permanent deletion of my Aquaaverse account and all associated personal and farm data.\n\n" +
+        "Registered Mobile Number: +91 " + raw + "\n" +
+        (reason ? "Note: " + reason + "\n" : "") +
+        "\nI understand this deletion is permanent and irreversible."
+      );
+      window.location.href = "mailto:suryatummala2120@gmail.com?subject=" + subject + "&body=" + body;
+      document.getElementById("formStatus").textContent =
+        "Your email app has been opened with a pre-filled deletion request to suryatummala2120@gmail.com. Send the email to complete submission.";
+    });
+  </script>
+</body>
+</html>

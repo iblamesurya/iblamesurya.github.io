@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%230e6b56'/><text x='16' y='22' text-anchor='middle' fill='white' font-size='18' font-family='sans-serif' font-weight='bold'>A</text></svg>" />
+  <title>Privacy Policy — Aquaaverse</title>
+  <style>
+    :root {
+      --bg: #f7f8f6;
+      --surface: #ffffff;
+      --ink: #111b18;
+      --muted: #4b5d56;
+      --primary: #0e6b56;
+      --border: #dfe6e2;
+      --soft: #ebf5f1;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+      --warn-ink: #92400e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Telugu", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 28px 18px 56px; }
+    header, .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .review-tag {
+      display: inline-block;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 26px; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--primary); }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; min-width: 520px; border-collapse: collapse; margin-top: 8px; font-size: 13.5px; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; overflow-wrap: anywhere; }
+    th { background: var(--soft); color: var(--ink); font-weight: 700; }
+    a { color: var(--primary); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 24px; }
+    footer a { margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">India DPDP Act 2023 &middot; IT Act 2000 &middot; Google Play Policy</span>
+      <h1>Privacy Policy for Aquaaverse</h1>
+      <p>
+        <strong>Effective Date:</strong> December 26, 2026 &nbsp;|&nbsp; <strong>Policy Version:</strong> <code>2026.12-IN-v2</code><br />
+        <strong>App Name:</strong> Aquaaverse &nbsp;|&nbsp; <strong>Android Package ID:</strong> <code>aquaa_verse.myapp</code><br />
+        <strong>Data Fiduciary (Solo Individual Developer):</strong> Surya Teja Tummala (Individual Developer of Aquaaverse)<br />
+        <strong>Privacy &amp; Grievance Officer Email:</strong> <a href="mailto:suryatummala2120@gmail.com">suryatummala2120@gmail.com</a><br />
+        <strong>Jurisdiction:</strong> Vijayawada, Andhra Pradesh, India
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>1. Data Fiduciary Identity &amp; Scope</h2>
+      <p>
+        Aquaaverse is developed and operated by <strong>Surya Teja Tummala</strong>, an individual solo developer based in Vijayawada, Andhra Pradesh, India ("Data Fiduciary", "I", or "my"). This Privacy Policy describes how personal data and aquaculture telemetry are collected, processed, stored, shared, and erased in compliance with India's Digital Personal Data Protection (DPDP) Act, 2023, DPDP Rules, 2025, the Information Technology Act, 2000 (Section 43A &amp; SPDI Rules), and the Google Play User Data Policy.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Itemized Personal Data Collected &amp; Purposes</h2>
+      <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Exact Fields Collected</th>
+            <th>Required / Optional</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Account &amp; Identity</td>
+            <td>Full name, 10-digit Indian mobile number (+91), profession, 18+ eligibility confirmation (<code>age_confirmed_18_plus</code> &amp; timestamp). <em>Exact age or date of birth is NOT collected.</em></td>
+            <td>Required for account registration</td>
+            <td>Account authentication, multi-device sync, farm team attribution, and DPDP Section 9 adult verification.</td>
+          </tr>
+          <tr>
+            <td>Farm &amp; Location Details</td>
+            <td>Farm name, coastal district/state/village, and optional device GPS coordinates (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>, opt-in only).</td>
+            <td>District optional; GPS strictly opt-in</td>
+            <td>Hyper-local coastal weather forecasts and nearest aquaculture mandi trade hub selection. Coordinates are quantized (~1.1 km) before weather/geocoding lookups.</td>
+          </tr>
+          <tr>
+            <td>Aquaculture &amp; Financial Logs</td>
+            <td>Pond details (species, area, DOC, stocking density), water quality logs, feeding logs, ABW sampling, farm expenses &amp; harvest ledgers.</td>
+            <td>User-entered</td>
+            <td>Core app functionality: 4-meal feed planning, water alerts, FCR analytics, and farm bookkeeping.</td>
+          </tr>
+          <tr>
+            <td>Photos &amp; Water Lab PDFs</td>
+            <td>Shrimp photos, check-tray photos, and water lab report photos/PDFs uploaded by the user.</td>
+            <td>Optional (feature-triggered)</td>
+            <td>AI disease screening, ABW sizing, and water report OCR. JPEG EXIF metadata (including GPS tags) is stripped on-device, and text notes are scrubbed of personal identifiers before AI inference.</td>
+          </tr>
+          <tr>
+            <td>Audio / Microphone</td>
+            <td><strong>NONE collected.</strong></td>
+            <td>Not collected</td>
+            <td><code>RECORD_AUDIO</code> permission is explicitly removed from the Android manifest.</td>
+          </tr>
+          <tr>
+            <td>Device, Push, Diagnostics &amp; Ads</td>
+            <td>FCM push token; optional opt-in PostHog EU analytics &amp; Firebase Crashlytics error reports (session replay permanently disabled); Android Advertising ID (<code>AD_ID</code>) on Free tier only via Unity Ads.</td>
+            <td>Analytics &amp; Crashlytics strictly opt-in; Ads Free-tier only</td>
+            <td>Urgent pond water push alerts, app stability debugging (if opted in), and Free-tier ad funding (disabled on Pro tier).</td>
+          </tr>
+          <tr>
+            <td>Payment Metadata</td>
+            <td>Subscription plan ID, Razorpay order/payment ID, Google Play purchase token. <em>Card numbers and UPI PINs are never seen or stored by Aquaaverse.</em></td>
+            <td>Paid Pro users only</td>
+            <td>Server-side receipt verification, Pro entitlement activation, and statutory Indian GST/Income Tax accounting.</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <!-- [LEGAL REVIEW RECOMMENDED]: Verify cross-border transfer notices align with latest DPDP Rules Section 16 notifications before scaling -->
+    <section class="card">
+      <span class="review-tag">[LEGAL REVIEW RECOMMENDED] Cross-Border Processing &amp; Sub-Processors</span>
+      <h2>3. Third-Party Processors &amp; Cross-Border Data Transfers</h2>
+      <p><strong>Aquaaverse NEVER sells, rents, or trades farmer personal data or farm ledgers.</strong> Data is processed strictly through the following technical service providers, some of which operate servers outside India (US/EU/Global) encrypted in transit via TLS 1.3:</p>
+      <ul>
+        <li><strong>Supabase Inc.</strong> — Cloud PostgreSQL database, GoTrue authentication, Edge Functions, and private image storage protected by Row-Level Security (RLS).</li>
+        <li><strong>Google Cloud / Gemini API</strong> — Multimodal AI inference for shrimp pathology screening, ABW sizing, and water lab OCR. Personal identifiers (names, phone numbers, emails, addresses, account IDs) are stripped before prompts reach Gemini; only anonymized pond parameters and an opaque request ID are transmitted.</li>
+        <li><strong>OpenWeatherMap &amp; OpenStreetMap Nominatim</strong> — Receive only quantized (~1.1 km) coordinates to fetch coastal weather and village/district names (zero user identifiers).</li>
+        <li><strong>Upstash Redis</strong> — Serverless rate-limiting and anonymized AI/weather response caching.</li>
+        <li><strong>PostHog (EU Cloud — <code>eu.i.posthog.com</code>)</strong> — Product analytics <strong>strictly opt-in</strong> (disabled by default; session replay is permanently OFF).</li>
+        <li><strong>Firebase Cloud Messaging &amp; Crashlytics (Google)</strong> — Push notifications for pond water alerts; Crashlytics crash reporting is <strong>strictly opt-in</strong>.</li>
+        <li><strong>Unity Ads</strong> — Serves Free-tier banner, interstitial, and rewarded ads using Android Advertising ID (<code>AD_ID</code>) and IP/device signals. Disabled on Pro tier and suppressed during critical pond alarms.</li>
+        <li><strong>Razorpay Software Pvt. Ltd. (India) &amp; Google Play Billing</strong> — Process Pro subscription payments directly under PCI-DSS / RBI guidelines.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Strictly 18+ Audience (DPDP Act Section 9)</h2>
+      <p>
+        Under Section 9 of India's DPDP Act, 2023, any individual under 18 years of age is classified as a child. Aquaaverse is intended exclusively for adult aquaculture farmers, farm managers, and technicians aged <strong>18 years and older</strong>. Registration requires an explicit unticked 18+ confirmation and does not knowingly collect data from minors. If you believe a minor has registered, email <a href="mailto:suryatummala2120@gmail.com">suryatummala2120@gmail.com</a> for immediate permanent erasure.
+      </p>
+    </section>
+
+    <!-- [LEGAL REVIEW RECOMMENDED]: Review retention timelines against latest DPDP Rule 8 and GST/Income Tax rules -->
+    <section class="card">
+      <span class="review-tag">[LEGAL REVIEW RECOMMENDED] Data Retention &amp; Security</span>
+      <h2>5. Security Safeguards, Retention &amp; Permanent Deletion</h2>
+      <ul>
+        <li><strong>Encryption &amp; Isolation:</strong> All network traffic enforces HTTPS / TLS 1.3 (cleartext HTTP is blocked). Database tables enforce PostgreSQL Row-Level Security (RLS), and uploaded photos reside in a private storage bucket (<code>disease-scans</code>) with owner-prefix RLS. Android cloud backup of local databases/preferences is disabled.</li>
+        <li><strong>Active Retention:</strong> Account and farm telemetry are retained while your account remains active so you can review multi-cycle crop analytics.</li>
+        <li><strong>Permanent Account Deletion:</strong> You may permanently delete your account and all farm data at any time in-app (<em>More &rarr; Farm Profile &amp; Privacy Settings &rarr; Delete Account &amp; Farm Data</em>) or via our public <a href="./delete-account.html">Account Deletion Portal</a> without reinstalling the app. Community posts are anonymized to <code>Deleted Farmer</code>.</li>
+        <li><strong>Statutory Exceptions:</strong> Upon deletion, (a) if you purchased a paid Pro plan, a minimal invoice reference decoupled from active profile PII may be retained up to 8 years under Indian Income Tax/GST law; and (b) anonymized security/erasure audit logs (hashed actor ID, event type, timestamp) are retained for at least <strong>365 days (1 year)</strong> as mandated by DPDP Rules 6(1)(e) and 8(3).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Your Rights Under India's DPDP Act, 2023 (Sections 6 &amp; 11–14)</h2>
+      <ul>
+        <li><strong>Right to Access &amp; Export (Section 11):</strong> View your stored profile and export a complete JSON copy inside the app under <em>More &rarr; Privacy &amp; My Data</em>.</li>
+        <li><strong>Right to Correction &amp; Erasure (Section 12):</strong> Edit personal details anytime or permanently delete your account and data.</li>
+        <li><strong>Right to Withdraw Consent (Section 6(4)):</strong> Toggle optional GPS location and Analytics/Crashlytics off anytime inside <em>Privacy &amp; My Data</em>; withdrawal immediately stops collection and resets PostHog identity.</li>
+        <li><strong>Right to Grievance Redressal (Section 13):</strong> Contact Grievance Officer <strong>Surya Teja Tummala</strong> at <a href="mailto:suryatummala2120@gmail.com">suryatummala2120@gmail.com</a>. Grievances are acknowledged within 24 hours and resolved within <strong>30 days</strong> (strictly under the 90-day DPDP maximum).</li>
+        <li><strong>Right to Nominate (Section 14):</strong> Email <a href="mailto:suryatummala2120@gmail.com">suryatummala2120@gmail.com</a> to designate an adult nominee to exercise your rights in the event of death or incapacity.</li>
+      </ul>
+    </section>
+
+    <section class="card" lang="te">
+      <h2>7. తెలుగు సారాంశం (గోప్యతా విధానం — DPDP చట్టం 2023)</h2>
+      <p>
+        <strong>డేటా ఫిడ్యూషరీ:</strong> సూర్య తేజ తుమ్మల (Aquaaverse వ్యక్తిగత డెవలపర్), విజయవాడ, ఆంధ్రప్రదేశ్, భారతదేశం.<br />
+        <strong>సేకరించే వివరాలు:</strong> పూర్తి పేరు, 10-అంకెల మొబైల్ నంబర్, వృత్తి, 18+ నిర్ధారణ (ఖచ్చితమైన వయస్సు సేకరించబడదు), ఫార్మ్ జిల్లా, చెరువు/నీటి/మేత/ఫైనాన్స్ రికార్డులు, మరియు ఐచ్ఛికంగా GPS &amp; రొయ్యల ఫోటోలు. వాయిస్/ఆడియో రికార్డింగ్ చేయబడదు.<br />
+        <strong>గోప్యతా రక్షణ:</strong> మీ వ్యక్తిగత వివరాలు ఎవరికీ విక్రయించబడవు. AI (Google Gemini) కి పంపే ముందు ఫోన్ నంబర్లు, పేర్లు, చిరునామాలు &amp; ఫోటో EXIF వివరాలు తొలగించబడతాయి. PostHog అనలిటిక్స్ &amp; Crashlytics పూర్తిగా ఆప్ట్-ఇన్ మాత్రమే (Session Replay పూర్తిగా ఆఫ్).<br />
+        <strong>మీ హక్కులు &amp; తొలగింపు:</strong> యాప్ లోని <em>మరిన్ని &rarr; గోప్యత &amp; నా డేటా</em> ద్వారా మీ డేటాను JSON గా డౌన్‌లోడ్ చేసుకోవచ్చు, అనుమతులు ఉపసంహరించవచ్చు లేదా ఖాతాను శాశ్వతంగా తొలగించవచ్చు (<a href="./delete-account.html">వెబ్ తొలగింపు పేజీ</a>).<br />
+        <strong>గ్రీవెన్స్ ఆఫీసర్:</strong> సూర్య తేజ తుమ్మల &middot; <a href="mailto:suryatummala2120@gmail.com">suryatummala2120@gmail.com</a> (30 రోజులలోపు పరిష్కారం).
+      </p>
+    </section>
+
+    <footer>
+      <a href="./terms-of-service.html">Terms of Service</a> &middot;
+      <a href="./delete-account.html">Delete Account</a> &middot;
+      <span>&copy; 2026 Surya Teja Tummala (Aquaaverse)</span>
+    </footer>
+  </div>
+</body>
+</html>
